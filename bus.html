@@ -1,0 +1,359 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Web-सेतु</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+    <link rel="icon" type="x-icon" href="image/company_logo.jpg">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css">
+</head>
+<style>
+    body {
+        background-image: url(image/main\ 2.jpg);
+    }
+</style>
+
+<body>
+
+    <!--main div container-->
+
+    <!--nav bar div -->
+    <div class="p-0 container-fluid">
+        <!--nav bar div -->
+        <nav style="background-color: rgb(17, 118, 100);" class="navbar navbar-expand-lg pd-0
+         navbar-light  fixed-top">
+            <div class="container-fluid">
+                <!-- Brand -->
+                <a class="navbar-brand text-rgb(11 52 64)" href="#"
+                    style="font-family: Pacifico, cursive; font-weight:bold; font-size: 40px;color: #8bedef; ;">Web-</a>
+                <a class="navbar-brand text-rgb(11 52 64)" href="#"
+                    style="font-family: Tillana, system-ui; font-weight:bold; font-size: 40px;margin-left: -1%;color: #8bedef;">सेतु</a>
+
+                <!-- Toggler/collapsibe Button -->
+                <button onclick="btnclick()" class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarContent" aria-controls="navbarContent" aria-expanded="false"
+                    aria-label="Toggle navigation" style="background-color: #fff;">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Navbar links -->
+                <div class="collapse navbar-collapse p-2" id="navbarContent"
+                    style="    background-color: rgb(5 120 105);width: 100; border-radius: 10px;">
+                    <ul id="nav-link" class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a id="nav-item" class="nav-link text-rgb(5, 2, 50)" href="index.html"
+                                style="font-size: 20px; font-family: cursive; font-weight: bold;color: aliceblue;">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a id="nav-item" class="nav-link text-rgb(11 52 64)" href="#project"
+                                style="font-size: 20px; font-family: cursive; font-weight: bold;color: aliceblue">Project</a>
+                        </li>
+                        <li class="nav-item">
+                            <a id="nav-item" class="nav-link text-rgb(11 52 64)" href="#about_us"
+                                style="font-size: 20px; font-family: cursive; font-weight: bold;color: aliceblue">About-us</a>
+                        </li>
+                        <li class="nav-item">
+                            <a id="nav-item" class="nav-link text-rgb(11 52 64)" href="#contact"
+                                style="font-size: 20px; font-family: cursive; font-weight: bold;color: aliceblue">Contact-us</a>
+                        </li>
+
+                        <!-- Dropdown -->
+                        <!-- Replace Bootstrap dropdown with custom  -->
+                        <ul class="navbar-nav">
+                            <!-- Dropdown Menu -->
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle text-rgb(11 52 64)" href="#"
+                                    id="navbarDropdownMenuLink" role="button" data-bs-toggle="dropdown"
+                                    aria-expanded="false"
+                                    style="font-size: 20px; font-family: cursive; font-weight: bold;color: aliceblue">
+                                    Services
+                                </a>
+                                <ul class="dropdown-menu" aria-labelledby="navbarDropdownMenuLink">
+                                    <li><a class="dropdown-item" href="edu.html">Education</a></li>
+                                    <li><a class="dropdown-item" href="e-comm.html">E-commerce</a></li>
+                                    <li><a class="dropdown-item" href="res.html">Restaurant</a></li>
+                                    <li><a class="dropdown-item" href="bus.html">Business</a></li>
+                                    <li><a class="dropdown-item" href="personal.html">Personal</a></li>
+                                    <li><a class="dropdown-item" href="hotel.html">Hotel</a></li>
+                                    <li><a class="dropdown-item" href="resort.html">Resorts</a></li>
+                                    <li><a class="dropdown-item" href="#">All type...</a></li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </ul>
+
+                    <!-- Right side Sign-in/Sign-up -->
+                    <!-- Button to Open Modal -->
+
+                    <a href="sign-up.html"><button class="btn btn-primary btn-lg rounded-pill shadow"
+                            data-bs-toggle="modal" data-bs-target="#authModal"
+                            style="height: 65px;padding: 15px;background-color: transparent;font-family: cursive;font-size: 20px;color: white;">
+                            <i class="bi bi-person" style="color: white;"></i> Sign In / Sign Up
+                        </button></a>
+
+
+                </div>
+            </div>
+    </div>
+    </div>
+    </div>
+
+    </nav>
+
+    <!-- image box web site image -->
+    <div class="hero">
+        <img src="image/business 2.jpg" alt="Background" class="hero-img" />
+        <div class="hero-content">...</div>
+    </div>
+
+    <!--div-1-->
+    <div class="container my-5">
+        <div class="row align-items-center">
+            <div class="col-md-6">
+                <div class=" p-4 rounded shadow-sm"
+                    style="    background: linear-gradient(0deg, rgba(255, 255, 255, 0.211) 0%, #01492a 100%);">
+                    <h4 class="fw-semibold" style="color: #8bedef;">Why Choose Us?</h4>
+                    <ul class="mb-0" style="color: #8bedef;">
+                        <li>Affordable & Transparent: Quality education at a budget-friendly price with no hidden costs.
+                        </li>
+
+                    </ul>
+                </div>
+            </div>
+            <div class="col-md-6 mb-4 mb-md-0">
+                <h2 class="fw-bold" style="color: white; font-family: cursive; font-size: 30px;
+      padding: 10px;">1.Responsive Landing/Home Page</h2>
+                <p class="text-light" style="font-size: 15px;">
+                    Your website will look great on mobile, tablet, and desktop, providing a smooth and professional
+                    first impression for students and visitors.
+                </p>
+            </div>
+        </div>
+    </div>
+    <!--div-2-->
+
+    <div class="container my-5">
+        <div class="row align-items-center">
+            <div class="col-md-6 mb-4 mb-md-0">
+                <h2 class="fw-bold" style="color: white; font-family: cursive; font-size: 30px;
+      padding: 10px;">2. Course/Program Listing + Detail Page</h2>
+                <p class="text-light" style="font-size: 15px;">
+                    All courses will be neatly listed, and each course will have a detailed page showing syllabus,
+                    duration, and fees for easy selection.
+                </p>
+            </div>
+            <div class="col-md-6">
+                <div class=" p-4 rounded shadow-sm"
+                    style="    background: linear-gradient(0deg, rgba(255, 255, 255, 0.211) 0%, #01492a 100%);">
+                    <h4 class="fw-semibold" style="color: #8bedef;">Why Choose Us?</h4>
+                    <ul class="mb-0" style="color: #8bedef;">
+                        <li>Student Support: Dedicated guidance and help throughout your learning journey.</li>
+
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!--div-3-->
+
+    <div class="container my-5">
+        <div class="row align-items-center">
+            <div class="col-md-6">
+                <div class=" p-4 rounded shadow-sm"
+                    style="    background: linear-gradient(0deg, rgba(255, 255, 255, 0.211) 0%, #01492a 100%);">
+                    <h4 class="fw-semibold" style="color: #8bedef;">Why Choose Us?</h4>
+                    <ul class="mb-0" style="color: #8bedef;">
+                        <li>Certification: Earn recognized certificates to enhance your portfolio</li>
+
+                    </ul>
+                </div>
+            </div>
+            <div class="col-md-6 mb-4 mb-md-0">
+                <h2 class="fw-bold" style="color: white; font-family: cursive; font-size: 30px;
+      padding: 10px;">3. User Registration & Login</h2>
+                <p class="text-light" style="font-size: 15px;">
+                    Students can create accounts and log in securely using email and password, with optional social
+                    login for convenience.
+                </p>
+            </div>
+        </div>
+    </div>
+
+
+    <!--div-4-->
+    <div class="container my-5">
+        <div class="row align-items-center">
+            <div class="col-md-6 mb-4 mb-md-0">
+                <h2 class="fw-bold" style="color: white; font-family: cursive; font-size: 30px;
+      padding: 10px;">4. Secure Hosting, HTTPS, and Backups</h2>
+                <p class="text-light" style="font-size: 15px;">
+                    Your website will be hosted securely with HTTPS and regular backups to protect student data and
+                    course content.
+                </p>
+            </div>
+            <div class="col-md-6">
+                <div class=" p-4 rounded shadow-sm"
+                    style="    background: linear-gradient(0deg, rgba(255, 255, 255, 0.211) 0%, #01492a 100%);">
+                    <h4 class="fw-semibold" style="color: #8bedef;">Why Choose Us?</h4>
+                    <ul class="mb-0" style="color: #8bedef;">
+                        <li>Expert Instructors: Learn from experienced web developers with real-world skills.</li>
+
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+
+    <style>
+        .hero {
+            min-height: 100svh;
+            position: relative;
+            overflow: hidden;
+            display: grid;
+            place-items: center;
+        }
+
+        .hero-img {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .hero::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: rgba(0, 0, 0, .45);
+        }
+
+        .hero-content {
+            position: relative;
+            color: #fff;
+            text-align: center;
+            padding: 2rem;
+        }
+    </style>
+
+
+
+
+    <footer class="text-center text-lg-start text-dark" style="background-color: rgb(38, 38, 38);padding: 20px;">
+        <!-- Section: Social media -->
+
+
+        <!-- Section: Links  -->
+        <section class="">
+            <div class="container text-center text-md-start mt-6">
+                <!-- Grid row -->
+                <div class="row mt-3">
+                    <!-- Grid column -->
+                    <div class="col-md-3 col-lg-4 col-xl-3 mx-auto mb-4">
+                        <!-- Content -->
+                        <h6 class="text-uppercase fw-bold text-light">Company:web-setu</h6>
+                        <hr class="text-light mb-4 mt-0 d-inline-block mx-auto"
+                            style="width: 60px; background-color: #7c4dff; height: 2px" />
+                        <p style="color: #ccc;">
+                            Web-सेतु didn’t just build us a website—they built us a digital identity. The
+                            design is sleek, the user experience is seamless, and our customers love it
+                        </p>
+                    </div>
+                    <!-- Grid column -->
+
+                    <!-- Grid column -->
+                    <div class="col-md-2 col-lg-2 col-xl-2 mx-auto mb-4">
+                        <!-- Links -->
+                        <h6 class="text-light text-uppercase fw-bold">Products</h6>
+                        <hr class="mb-4 mt-0 d-inline-block mx-auto"
+                            style="width: 60px; background-color: #7c4dff; height: 2px" />
+                        <p>
+                            <a href="#!" class="text-blue">MDBootstrap</a>
+                        </p>
+                        <p>
+                            <a href="#!" class="text-blue">MDWordPress</a>
+                        </p>
+                        <p>
+                            <a href="#!" class="text-blue">BrandFlow</a>
+                        </p>
+                        <p>
+                            <a href="#!" class="text-blue">Bootstrap Angular</a>
+                        </p>
+                    </div>
+                    <!-- Grid column -->
+
+                    <!-- Grid column -->
+                    <div class="col-md-3 col-lg-2 col-xl-2 mx-auto mb-4">
+                        <!-- Links -->
+                        <h6 class="text-light text-uppercase fw-bold">Useful links</h6>
+                        <hr class="mb-4 mt-0 d-inline-block mx-auto"
+                            style="width: 60px; background-color: #7c4dff; height: 2px" />
+                        <p>
+                            <a href="#home" class="text-blue">Home</a>
+                        </p>
+                        <p>
+                            <a href="#project" class="text-blue">Projects</a>
+                        </p>
+                        <p>
+                            <a href="#about_us" class="text-blue">about us</a>
+                        </p>
+                        <p>
+                            <a href="#!" class="text-blue">Help</a>
+                        </p>
+                    </div>
+                    <!-- Grid column -->
+
+                    <!-- Grid column -->
+                    <div class="col-md-4 col-lg-3 col-xl-3 mx-auto mb-md-0 mb-4">
+                        <!-- Links -->
+                        <h6 id="contact" class="text-uppercase fw-bold text-light">Contact</h6>""
+                        <a href="https://www.linkedin.com/in/web-setu-164b4b381/"><i class=" bi bi-linkedin"></i></a>
+                        <a href="https://www.instagram.com/websetu.32?igsh=MTJwdXI3enBqdnpxNA=="><i id="insta"
+                                class="bi bi-instagram"></i></a>
+                        <a href="https://wa.me/916267277294"><i id="whatsapp" class="ml-2 bi bi-whatsapp"></i></a>
+                        <hr class="mb-4 mt-0 d-inline-block mx-auto"
+                            style="width: 60px; background-color: #7c4dff; height: 2px" />
+                        <p style="color: #fff;"><i class="fas fa-home mr-3"></i> Makronia , sagar (m.p.)</p>
+                        <p style="color: #fff;"><i class="fas fa-envelope mr-3"></i>
+                            vaibhav7290119@gmail.com
+                        </p>
+                        <p style="color: #fff;"><i class="fas fa-phone mr-3"></i> +91 6267277294</p>
+                        <p style="color: #fff;"><i class="fas fa-print mr-3"></i> +91 9131819391</p>
+                    </div>
+                    <!-- Grid column -->
+                </div>
+                <!-- Grid row -->
+            </div>
+        </section>
+        <!-- Section: Links  -->
+
+        <!-- Copyright -->
+        <div class="text-center p-3" style="background-color: rgba(0, 0, 0, 0.2); color: white;">
+            © 2020 Copyright:
+            <a class="text-loght" href="https://mdbootstrap.com/">MDBootstrap.com</a>
+        </div>
+        <!-- Copyright -->
+    </footer>
+
+
+</body>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"
+    integrity="sha512-NcZdtrT77bJr4STcmsGAESr06BYGE8woZdSdEgqnpyqac7sugNO+Tr4bGwGF3MsnEkGKhU2KL2xh6Ec+BqsaHA=="
+    crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollTrigger.min.js"
+    integrity="sha512-P2IDYZfqSwjcSjX0BKeNhwRUH8zRPGlgcWl5n6gBLzdi4Y5/0O4zaXrtO4K9TZK6Hn1BenYpKowuCavNandERg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+<script src="script.js"></script>
+<script src="sing.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
